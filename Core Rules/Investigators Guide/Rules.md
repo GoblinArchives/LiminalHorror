@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Core Rules
+title: Rules
 nav_order: 4
 parent: Investigator's Guide
 grand_parent: Core Rules
