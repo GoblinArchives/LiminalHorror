@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Resources
-nav_order: 5
+nav_order: 6
 parent: Public Play Program
 description: Resources for Public Play Program Facilitators.
 ---
