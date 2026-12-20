@@ -10,6 +10,8 @@ plugins:
 include:
   - js
 
+nav_external_links_new_tab: true
+
 # Enable or disable the search button that appears in the bottom right corner of every page
 # Supports true or false (default)
 search.button: true
