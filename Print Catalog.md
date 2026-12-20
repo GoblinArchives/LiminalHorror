@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Print Catalog
-nav_order: 2
+nav_order: 11
 permalink: /print/
 description: A catalog for all of the Liminal Horror first party and third party products in print.
 ---
