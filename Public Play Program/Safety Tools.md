@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Safety Tools
-nav_order: 8
+nav_order: 2
 parent: Public Play Program
 description: Advice on using safety tools in your public games.
 ---
@@ -75,4 +75,4 @@ This system of launching play has the table set expectations as a group in order
 This resource, co-curated by Kienna Shaw and Lauren Bryant-Monk, is a free resource that aims to make a toolkit that is easy to access, lowering the barrier for play. This archive of sorts is a living document that makes resources readily available to all tables. You can find out more (and access many of the resources) here: [https://ttrpgsafetytoolkit.com/](https://ttrpgsafetytoolkit.com/)
 
 
-<p></p>
+## [Back to Public Play Program Overview](https://liminalhorrorrpg.com/ppp/)
