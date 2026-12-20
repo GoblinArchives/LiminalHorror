@@ -91,3 +91,6 @@ Our discords are:
 * Goblin Archives  
 * Josh D  
 * Emo Sludge
+
+## **Disclaimer**
+The resources, support and assets provided to Facilators in the Public Play Program are intended for use within the program (or home play). Facilitators are able to remix, reuse, and adapt the resources for those purposes (public play for Liminal Horror).
