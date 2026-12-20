@@ -4,7 +4,7 @@ title: Public Play Program
 nav_order: 2
 has_children: true
 permalink: /ppp/
-description: Run public games and get free stuff. Liminal Horror Public Play Program is organized play for Facilitators who want to run games in public in exchange for free items and support from the LH team.
+description: Run public games and get free stuff. Liminal Horror Public Play Program is a framework for Facilitators who want to run games in public in exchange for free items and support from the LH team.
 ---
 
 ![Public Play Program](/img/ppp.png)
