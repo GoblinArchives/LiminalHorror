@@ -23,6 +23,7 @@ It’s always worth reminding we’re a small team who makes all this stuff by h
 * [Safety Tools](https://liminalhorrorrpg.com/Public%20Play%20Program/Safety%20Tools/)
 * [Advertising for Public Games](https://liminalhorrorrpg.com/Public%20Play%20Program/Advertising%20for%20Public%20Games/)
 * [Advice for Running Public Games](https://liminalhorrorrpg.com/Public%20Play%20Program/Advice%20for%20Running%20Public%20Games/)
+* [Tips for Running Horror](https://liminalhorrorrpg.com/Public%20Play%20Program/Tips%20for%20Running%20Horror/)
 * [Resources](https://liminalhorrorrpg.com/Public%20Play%20Program/Resources/)
 
 

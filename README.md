@@ -19,19 +19,15 @@ Liminal Horror is a rules-lite survival horror roleplaying game about normal cha
 
 ## Deluxe Edition
 The Liminal Horror Deluxe Edition expands upon the Investigators Edition, giving you everything you need to run modern horror in an easy to approach format. With simple rules and procedures for play, you can explore the strange and dangerous things that will forever change your characters. All releases are compatible with one another (Deluxe Edition, Investigators, Legacy, web-based).
-
-The Deluxe Edition includes:
-
-- **Investigator's Guide:** Including the process for creating an Investigator, rules for running horror, and Fallout to change characters in strange and terrifying ways.
-- **Facilitator's Guide:**  A collection of essays, advice, tips, and procedures for weaving horror into your tabletop games.
-- **Catalog of the Strange:** A collection of weird and horrid entities, objects, organization, and characters for your Investigators to encounter. 
-- **The Haunted Pacific Northwest:** A setting guide and sandbox with locations, campaign frameworks, and three original scenarios for your table.
-- **Appendices:** A series of optional mechanics, tables, conversion guides for other systems, and resources to expand and change your game, including 30 generic maps of locations you can use quickly at the table.
-- **Reference Aides:** A collection of tools for quick support during play, including a comprehensive index of the entire book.
-
 Available now!
 - Digital pdf on [itch](https://goblinarchives.itch.io/liminal-horror-deluxe-edition) and on [drivethrurpg](https://www.drivethrurpg.com/en/product/574432/liminal-horror-deluxe-edition).
 - [Physical Pre-Order](https://liminal-horror-deluxe-edition.backerkit.com/hosted_preorders): The physical book can be is available for pre-order on Backerkit. 
+
+## Liminal Horror Public Play Program 2027!
+Run public games and earn rewards. The Liminal Horror Public Play Program helps Facilitators run games in public in exchange for free stuff! Our goal with this program is to support more public play using Liminal Horror and continue to build the LH community, providing as much support as our small dev team can\! We’ve designed this program to provide support to facilitators and reward them for running sessions that are open to the public. It’s always worth reminding we’re a small team who makes all this stuff by hand. Our goal is to continue to foster a community of play and support for Liminal Horror\!
+- [Public Play Program Overview page](https://liminalhorrorrpg.com/ppp/)
+- [Facilitator Sign-Up Form (to get started)](https://forms.gle/zRjZnStZYXQEt8GN9)  
+- [Game Submission Form (log every session)](https://forms.gle/svmVcpVQ5rXPZjpz9)
 
 ## Additional Liminal Horror Resources
 - [First Party Scenarios](https://goblinarchives.itch.io/): Digital copies of the rules and official scenarios can be found on our itch.io page.
