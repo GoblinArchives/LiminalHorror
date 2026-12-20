@@ -19,6 +19,12 @@ It’s always worth reminding we’re a small team who makes all this stuff by h
 **Quick Links:**
 * [Facilitator Sign-Up Form (to get started)](https://forms.gle/zRjZnStZYXQEt8GN9)  
 * [Game Submission Form (log every session)](https://forms.gle/svmVcpVQ5rXPZjpz9)
+* [Community Guidelines](https://liminalhorrorrpg.com/Public%20Play%20Program/Community%20Guidelines/)
+* [Safety Tools](https://liminalhorrorrpg.com/Public%20Play%20Program/Safety%20Tools/)
+* [Advertising for Public Games](https://liminalhorrorrpg.com/Public%20Play%20Program/Advertising%20for%20Public%20Games/)
+* [Advice for Running Public Games](https://liminalhorrorrpg.com/Public%20Play%20Program/Advice%20for%20Running%20Public%20Games/)
+* [Resources](https://liminalhorrorrpg.com/Public%20Play%20Program/Resources/)
+
 
 ## **How does it work?**
 
@@ -34,8 +40,9 @@ Joining the Public Play Program ‘27 is a great way to get a multitude of suppo
 
 After you sign up using the **[Facilitator Sign-Up Form:](https://forms.gle/zRjZnStZYXQEt8GN9)**
 
-* **Exclusive Itch Access:** You will get access to a Public Play Program exclusive itch page that has a ton of one-shot and module support you cannot find anywhere else. This includes a few modules unreleased to the public intended to only be for public play (Midnight Screaming and Liminal Horror Outbreak).  
+* **Exclusive Itch Access:** You will get access to a Public Play Program exclusive itch page that has a ton of one-shot and module support you cannot find anywhere else. This includes a few modules unreleased to the public intended to only be for public play that will be released throughout 2027 to PPP Facilitators (Midnight Screamingm a one-shot for Hungry Hollow, and Liminal Horror Outbreak).  
 * **Discord Access:** When you sign up you will get a link to to get access to the Liminal Horror Discord Channel \# Public Play Program, where you can connect with the team and other PPP Facilitators.
+* Support and resources for running public games, created by the Liminal Horror dev team.
 
 After you start loggings session using the **[Game Submission Form](https://forms.gle/svmVcpVQ5rXPZjpz9)**
 
