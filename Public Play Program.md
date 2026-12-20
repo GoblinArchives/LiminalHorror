@@ -64,16 +64,13 @@ After you start loggings session using the **[Game Submission Form](https://form
 
 ## **Con Exclusive Modules**
 
-During the 2027 Public Play Program we will be releasing three modules that Facilitators in the Public Play Program ‘27 get exclusive access to:
+During the 2027 Public Play Program we will be releasing three modules that Facilitators in the Public Play Program ‘27 get exclusive access to. These will not available to the public:
 
-1. **Hungry Hollow Demo (a redesign to reframe Hungry Hollow for public play/not available to the public):**  The crew of This Mysterious Life have come to Hungry Hollow chasing a lead that the Church of Celestial Science was secretly negotiating to buy the town’s church. While at the Emerald Scale Bed & Breakfast, they were drugged by an Apiarist and taken by the Wilkes Boys to the Sub-Rosa to be implanted with Parasite Bees. The goal of this scenario is simply to escape the Sub-Rosa.  
-2. **Midnight Screaming (coming soon):** The players take the role of horror enthusiasts set to see a midnight screening of an unreleased film. Things turn surreal, leading to the exploration of an otherworldly theater.  
-3. **Liminal Horror Outbreak (coming soon)\!** A convention exclusive scenario Outbreak\! This three-connected-table event has each group trying to survive the outbreak that has befallen Gateway City. The only way to play it is to have it hosted at a convention or event. While designed to be run at three tables simultaneously, Public Play Program Facilitators can get creative at running each connected scenario individually (there are embedded tools to simulate the simultaneous play).  
-   1. **Survivors:** The Survivors meet outside of city hall and where they seek refuge from the impending threat. Inside city hall they face a variety of dangers and end up in the service tunnels beneath city hall seeking a way to escape.  
-   2. **Operators:** The Operators scenario follows the SCAARS team for the Bloodstone Group as they attempt to acquire a Panopticon asset that had gone missing in the chaos of the outbreak, alongside the scientist that smuggled it out of the lab. Their search takes them to a municipal building and later a crawl through underground public utilities.   
-   3. **Scientists:** The scientists have been on lockdown for the past 12-24 hours following a power surge, gunshots, explosions, and a massive crash in the main elevator, the weird sounds. The alarm bells have been going off constantly along with the SECURITY BREACH LOCKDOWN.
+1. **Hungry Hollow Demo (a redesign to reframe Hungry Hollow for public play)**  
+2. **Midnight Screaming (coming soon)**   
+3. **Liminal Horror Outbreak (coming soon)** 
 
-**You will also get access to:**
+**You will also get access to the following scenarios:**
 
 * The Chair (a one-shot featured in Case Files 01\)  
 * Silent Street Station (a one-shot featured in Liminal Horror Deluxe Edition)  
