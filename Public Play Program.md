@@ -41,7 +41,7 @@ Joining the Public Play Program ‘27 is a great way to get a multitude of suppo
 
 After you sign up using the **[Facilitator Sign-Up Form:](https://forms.gle/zRjZnStZYXQEt8GN9)**
 
-* **Exclusive Itch Access:** You will get access to a Public Play Program exclusive itch page that has a ton of one-shot and module support you cannot find anywhere else. This includes a few modules unreleased to the public intended to only be for public play that will be released throughout 2027 to PPP Facilitators (Midnight Screamingm a one-shot for Hungry Hollow, and Liminal Horror Outbreak).  
+* **Exclusive Itch Access:** You will get access to a Public Play Program exclusive itch page that has a ton of one-shot and module support you cannot find anywhere else. This includes a few modules unreleased to the public intended to only be for public play that will be released throughout 2027 to PPP Facilitators (Midnight Screaming, a one-shot for Hungry Hollow, and Liminal Horror Outbreak).  
 * **Discord Access:** When you sign up you will get a link to to get access to the Liminal Horror Discord Channel \# Public Play Program, where you can connect with the team and other PPP Facilitators.
 * Support and resources for running public games, created by the Liminal Horror dev team.
 
@@ -60,17 +60,17 @@ After you start loggings session using the **[Game Submission Form](https://form
 | 0              | On sign-up you get access to the exclusive itch page and discord channel. |
 | 1              | Public Play Program ID                                       |
 | 3              | 1 month of free patreon.                                     |
-| 5              | Physical Reward (Play Aids)                                  |
+| 5              | Physical Reward                                  |
 | 7              | 3 months free patreon access.                                |
-| 9              | Physical Reward (zine)                                       |
-| 11             | Physical reward (Zach Hazard art from the Physical World Archives) |
+| 9              | Physical Reward                                       |
+| 11             | Physical reward |
 | 13             | Mystery Zine                                                 |
 
 **\* Any additionally logged games will go towards the end of season ranking (the top three Facilitators will get something special).**  
 **\*\* Digital Rewards will be fulfilled quarterly.**  
 **\*\*\* Physical Rewards will be mailed after the season ends (Jan 2028\) or sometime after a Facilitator hits 13, whichever’s soonest\!**
 
-## **Con Exclusive Modules**
+## **PPP Exclusive Modules**
 
 During the 2027 Public Play Program we will be releasing three modules that Facilitators in the Public Play Program ‘27 get exclusive access to. These will not available to the public:
 

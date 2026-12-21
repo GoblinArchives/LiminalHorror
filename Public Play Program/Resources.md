@@ -8,6 +8,7 @@ description: Resources for Public Play Program Facilitators.
 
 
 ## **Resources**
+Here are some additional resources you can use to support public games!
 
 * [The Liminal Horror Public Play Program Exclusive Itch Page](https://goblinarchives.itch.io/public-play-program) is full of exclusive scenario and resources to get you started (access is granted at sign-up for the public play program). It has everything you need including Form Fillable + Printable Character Sheets (with rules references), Pregenerated Characters and reference aids (Creating an Investigator Flowchart, Facilitator Reference, Procedure of Play, Rules Summary)
 * [Advice on running public games](https://liminalhorrorrpg.com/Public%20Play%20Program/Advice%20for%20Running%20Public%20Games/) by Josh Domanski
